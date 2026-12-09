@@ -1,6 +1,24 @@
-# md04bestellmenge
+<p align="center">
+  <img src="assets/logo.png" alt="md04bestellmenge" width="128" />
+</p>
 
-Calculates how much of one BANF is really required by a cutoff date, from a German SAP MD04 Excel export.
+<h1 align="center">md04bestellmenge</h1>
+
+<p align="center">Calculates how much of one BANF is really required by a cutoff date, from a German SAP MD04 Excel export.</p>
+
+<p align="center">
+  <a href="#readme-en"><img alt="English" src="https://img.shields.io/badge/English-EN-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-de"><img alt="Deutsch" src="https://img.shields.io/badge/Deutsch-DE-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-zh"><img alt="中文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-ZH-0F766E?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="version" src="https://img.shields.io/badge/version-n%2Fa-0F172A?style=flat-square" />
+  <img alt="status" src="https://img.shields.io/badge/status-internal-B45309?style=flat-square" />
+</p>
+
+<a id="readme-en"></a>
 
 ## English
 
@@ -86,6 +104,8 @@ Accepted date forms are `TT.MM.JJJJ`, `YYYY-MM-DD`, `MM/DD/YYYY`, and `DD/MM/YYY
 - Customised SAP column titles must be added to the header candidates in the script. This tool is independent of SAP and is not an SAP product.
 - `MM/DD/YYYY` and `DD/MM/YYYY` can be ambiguous. Prefer `31.12.2026` or `2026-12-31`.
 
+<a id="readme-de"></a>
+
 ## Deutsch
 
 ### Überblick
@@ -169,6 +189,8 @@ Zulässige Datumsformen: `TT.MM.JJJJ`, `YYYY-MM-DD`, `MM/DD/YYYY` und `DD/MM/YYY
 - `openpyxl` meldet `InvalidFileException`, wenn der Pfad leer ist, auf einen Ordner zeigt oder keine gültige `.xlsx`-Datei ist. Alte `.xls`-Dateien zuerst als `.xlsx` speichern.
 - Angepasste SAP-Spaltentitel müssen in den Spaltenkandidaten des Skripts ergänzt werden. Das Werkzeug ist unabhängig von SAP und kein SAP-Produkt.
 - `MM/DD/YYYY` und `DD/MM/YYYY` können mehrdeutig sein. `31.12.2026` oder `2026-12-31` verwenden.
+
+<a id="readme-zh"></a>
 
 ## 中文
 
